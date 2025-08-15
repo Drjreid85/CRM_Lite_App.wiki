@@ -21,9 +21,6 @@ Welcome to the CRM_Lite_App wiki!
 - JavaFX SDK **24** unzipped locally (e.g. `~/Downloads/javafx-sdk-24.0.2/`)
 - Optional: SLF4J jars (included in repo)
 
-> Tip: set the JavaFX path when building/running:
-> `export JFX="$HOME/Downloads/javafx-sdk-24.0.2/lib"`
-
 ---
 
 ## Quick Start (already built)
